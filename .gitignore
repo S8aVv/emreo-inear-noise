@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+# recordings and sensor logs stay out of the repository
+*.wav
+*.csv
+# outputs of the scripts
+*.png
+*.json
